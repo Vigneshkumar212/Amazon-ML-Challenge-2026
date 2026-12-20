@@ -1,0 +1,35 @@
+# --- Competition material (Amazon's / organisers' files, not ours to redistribute) ---
+student_resource/
+problem-statement/
+**/.DS_Store
+
+# --- Private notes / team submission material (not for the public repo) ---
+CLAUDE.md
+deliverables/
+cleanup_space.ps1
+
+# --- Generated / intermediate files (all reproducible from code) ---
+work/
+output/
+*.parquet
+*.tsv
+
+# Per-version prediction copies are ~95 MB each; keep metrics/meta/logs, not the big files
+experiments/*/matching_results.tsv
+experiments/*/lgb_model.txt
+
+# --- Final submission zip ---
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+Thumbs.db
